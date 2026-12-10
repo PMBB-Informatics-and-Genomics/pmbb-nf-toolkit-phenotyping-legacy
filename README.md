@@ -1,3 +1,7 @@
+> [!IMPORTANT]
+> **Superseded by [pmbb-nf-toolkit-phenotyping](https://github.com/PMBB-Informatics-and-Genomics/pmbb-nf-toolkit-phenotyping) (v1.0.0 and later).** This repository is archived; its old tags remain here.
+> If you ran this pipeline before, run `nextflow drop PMBB-Informatics-and-Genomics/pmbb-nf-toolkit-phenotyping` once, then use the new repository.
+
 # pmbb-nf-toolkit-phenotyping
 
 Modular Nextflow DSL2 phenotyping pipeline for biobanks (Penn Medicine Biobank, All of Us, UK Biobank, and others).
